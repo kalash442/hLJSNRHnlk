@@ -1,0 +1,12 @@
+name: WaterSword
+version: '1.0'
+main: ru.watersword.WaterSword
+api-version: '1.21'
+commands:
+  watersword:
+    description: Выдать водяной меч
+    usage: /watersword give [игрок]
+    permission: watersword.give
+permissions:
+  watersword.give: { default: op }
+  watersword.use: { default: true }
